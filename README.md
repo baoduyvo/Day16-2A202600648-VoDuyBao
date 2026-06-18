@@ -113,3 +113,5 @@ Thay thế `token_estimate` và `latency_ms` hardcoded trong `agents.py` bằng 
 | `run_benchmark.py` | Script chạy đánh giá |
 | `autograde.py` | Chấm điểm tự động từ `report.json` |
 | `data/hotpot_mini.json` | 8 câu hỏi multi-hop mẫu (dùng cho mock) |
+
+# Day16-2A202600648-VoDuyBao
